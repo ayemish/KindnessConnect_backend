@@ -73,7 +73,6 @@ docs/_build/
 .ipynb_checkpoints
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -99,3 +98,5 @@ dmypy.json
 *.log
 # Exclude the entire secrets directory where your JSON key is stored
 /secrets/
+config.bat
+node_modules
